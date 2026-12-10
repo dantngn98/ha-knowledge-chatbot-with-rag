@@ -1,0 +1,23 @@
+# Core pipeline
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-chroma>=1.0
+chromadb>=1.0
+langchain-community>=0.4
+pymupdf>=1.24
+rank-bm25>=0.2.2
+# Local Hugging Face embeddings (pulls in PyTorch: a large first install)
+langchain-huggingface>=1.0
+sentence-transformers>=3.0
+# LLM harness
+openai>=1.54
+pydantic>=2.7
+tenacity>=8.2
+python-dotenv>=1.0
+# UI
+streamlit>=1.40
+# Evaluation output
+pandas>=2.0
+openpyxl>=3.1
+# Tests
+pytest>=8.0

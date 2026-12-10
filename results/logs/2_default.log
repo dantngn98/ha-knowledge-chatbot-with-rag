@@ -1,0 +1,32 @@
+Loaded 27 questions; config RetrievalConfig(mode='hybrid', k=4, parent_page=True, expand_aliases=True, chunk_size=800, overlap=120, prefix=True, variant_headers=True)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2730.19it/s]
+  Reusing existing index C:\Users\thanh\OneDrive\Documents\Claude\ha-knowledge-chatbot-with-rag\chroma_db/6c6ae55e8e
+[Q1] What is the estimated battery life of the Omega AI+ ITC R with streaming?
+[Q2] How long does the battery last on the Omega AI+ IIC NW?
+[Q3] What is the peak OSPL90 of the Omega AI+ RIC 312 with the P receiver?
+[Q4] Is an UP receiver available for the Omega AI+ mRIC R?
+[Q5] How much wind noise reduction does the Omega AI+ 20 tech tier provide?
+[Q6] Which charger with an onboard battery fits the Omega AI+ mRIC R, and what is its part number?
+[Q7] Is Respiratory Rate available on Edge AI?
+[Q8] What does a QuickSIN score above 7 dB indicate?
+[Q9] What firmware version is required for Auracast on Omega AI?
+[Q10] What is the peak gain of the Omega AI+ CIC R NW with the UP receiver?
+[Q11] What is the equivalent input noise of the Omega AI+ CIC R NW with expansion on?
+[Q12] Is DNN 360 available in custom hearing aids?
+[Q13] What is the battery life of the Omega AI+ RIC 312 with streaming?
+[Q14] Which Omega AI+ products support Binaural Speech in Loud Noise?
+[Q15] How many ready-to-fit masking stimuli does Multiflex Tinnitus Pro offer?
+[Q16] What is the input saturation level of Starkey Omega AI+ hearing aids?
+[Q17] What latency is listed on the Omega AI+ mRIC R data sheet?
+[Q18] What is the part number of the StarLink Edge TV Streamer?
+[Q19] How much machine noise reduction does the Omega AI+ 16 tech tier provide?
+[Q20] When does the hearing aid collect a Respiratory Rate measurement?
+[Q21] What is the IP rating of the StarLink Edge TV Streamer?
+[Q22] What is the list price of the Omega AI+ 24 RIC 312?
+[Q23] Which proprietary fitting formula delivers more gain for soft speech and improved high-frequency audibility?
+[Q24] Which cochlear processors support bimodal streaming via DualSync?
+[Q25] Which IIC NW matrix has the highest peak OSPL90, and what is the value?
+[Q26] Is the Omega AI+ IIC NW available in the 20 tech tier?
+[Q27] Is the StarLink Mini Remote Microphone compatible with Omega AI+?
+
+Spent $0.0186 over 108 calls. Wrote C:\Users\thanh\OneDrive\Documents\Claude\ha-knowledge-chatbot-with-rag\results\results_hybrid_page_k4.xlsx
